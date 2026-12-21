@@ -1,0 +1,16 @@
+INFO     OPERATIONS_KAFKA_PRODUCER_TEST_CLIENT:producer.py:27 Kafka message produced operations-service.operation-event.inbox
+INFO     OPERATIONS_KAFKA_PRODUCER_TEST_CLIENT:producer.py:34 Kafka producer flush started
+INFO     OPERATIONS_KAFKA_PRODUCER_TEST_CLIENT:producer.py:36 Kafka producer flush finished
+INFO     OPERATIONS_HTTP_TEST_CLIENT:logger_event_hook.py:12 GET http://127.0.0.1:8002/api/v1/operations?userId=75fb993c-c208-4339-8e87-60de2715de1b - Waiting for response
+INFO     OPERATIONS_HTTP_TEST_CLIENT:logger_event_hook.py:18 GET http://127.0.0.1:8002/api/v1/operations?userId=75fb993c-c208-4339-8e87-60de2715de1b - Status 200
+INFO     OPERATIONS_ASSERTIONS:operations.py:55 Check get operations response from events
+INFO     BASE_ASSERTIONS:base.py:10 Check that "operations count" equals to 1
+INFO     OPERATIONS_ASSERTIONS:operations.py:20 Check operation from event
+INFO     BASE_ASSERTIONS:base.py:10 Check that "type" equals to PURCHASE
+INFO     BASE_ASSERTIONS:base.py:10 Check that "status" equals to COMPLETED
+INFO     BASE_ASSERTIONS:base.py:10 Check that "amount" equals to 415.88
+INFO     BASE_ASSERTIONS:base.py:10 Check that "user_id" equals to 75fb993c-c208-4339-8e87-60de2715de1b
+INFO     BASE_ASSERTIONS:base.py:10 Check that "card_id" equals to b6e5aaed-a72b-4b88-8c99-60ea70986e0b
+INFO     BASE_ASSERTIONS:base.py:10 Check that "category" equals to water
+INFO     BASE_ASSERTIONS:base.py:10 Check that "created_at" equals to 1983-10-04 19:23:28.454454
+INFO     BASE_ASSERTIONS:base.py:10 Check that "account_id" equals to 775b9adc-6c4e-4ab0-8f79-ab45f3a47977

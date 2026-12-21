@@ -1,0 +1,16 @@
+INFO     OPERATIONS_KAFKA_PRODUCER_TEST_CLIENT:producer.py:27 Kafka message produced operations-service.operation-event.inbox
+INFO     OPERATIONS_KAFKA_PRODUCER_TEST_CLIENT:producer.py:34 Kafka producer flush started
+INFO     OPERATIONS_KAFKA_PRODUCER_TEST_CLIENT:producer.py:36 Kafka producer flush finished
+INFO     OPERATIONS_GRPC_TEST_CLIENT:logger_interceptor.py:11 REQUEST: /contracts.services.operations.OperationsService/GetOperations
+INFO     OPERATIONS_GRPC_TEST_CLIENT:logger_interceptor.py:13 RESPONSE: /contracts.services.operations.OperationsService/GetOperations
+INFO     OPERATIONS_ASSERTIONS:operations.py:68 Check get operations response from events
+INFO     BASE_ASSERTIONS:base.py:10 Check that "operations count" equals to 1
+INFO     OPERATIONS_ASSERTIONS:operations.py:36 Check operation from event
+INFO     BASE_ASSERTIONS:base.py:10 Check that "type" equals to 4
+INFO     BASE_ASSERTIONS:base.py:10 Check that "status" equals to 1
+INFO     BASE_ASSERTIONS:base.py:10 Check that "amount" equals to 291.79
+INFO     BASE_ASSERTIONS:base.py:10 Check that "user_id" equals to a18f9a82-d9be-465d-a07b-04f5c6922ea2
+INFO     BASE_ASSERTIONS:base.py:10 Check that "card_id" equals to 36485cf3-c0eb-46df-84c9-ced80f607580
+INFO     BASE_ASSERTIONS:base.py:10 Check that "category" equals to electricity
+INFO     BASE_ASSERTIONS:base.py:10 Check that "created_at" equals to 2004-05-12 05:50:32
+INFO     BASE_ASSERTIONS:base.py:10 Check that "account_id" equals to b1f40899-76da-4dfe-ab7b-12130899e1d4

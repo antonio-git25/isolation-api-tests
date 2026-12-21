@@ -1,0 +1,22 @@
+INFO     sqlalchemy.engine.Engine:base.py:2698 BEGIN (implicit)
+INFO     sqlalchemy.engine.Engine:base.py:1842 INSERT INTO operations (id, type, status, amount, user_id, card_id, account_id, category, created_at) VALUES (%(id)s::UUID, %(type)s, %(status)s, %(amount)s, %(user_id)s::UUID, %(card_id)s::UUID, %(account_id)s::UUID, %(category)s, %(created_at)s)
+INFO     sqlalchemy.engine.Engine:base.py:1842 [cached since 1.191s ago] {'id': UUID('95da4463-edcb-457a-8174-b4bd7593c25f'), 'type': <OperationTestType.PURCHASE: 'PURCHASE'>, 'status': <OperationTestStatus.IN_PROGRESS: 'IN_PROGRESS'>, 'amount': 930.92, 'user_id': UUID('9ae51409-328a-4631-8bab-fd518d1657b4'), 'card_id': UUID('a37797c6-f153-4c9a-9e6a-31078306434e'), 'account_id': UUID('33d5b7c1-6807-47a9-b957-a0f2a353c35f'), 'category': 'satellite', 'created_at': datetime.datetime(1995, 4, 18, 13, 34, 37, 609300)}
+INFO     sqlalchemy.engine.Engine:base.py:1842 SELECT operations.id, operations.type, operations.status, operations.amount, operations.user_id, operations.card_id, operations.account_id, operations.category, operations.created_at 
+FROM operations 
+WHERE operations.id = %(pk_1)s::UUID
+INFO     sqlalchemy.engine.Engine:base.py:1842 [cached since 1.19s ago] {'pk_1': UUID('95da4463-edcb-457a-8174-b4bd7593c25f')}
+INFO     sqlalchemy.engine.Engine:base.py:2704 COMMIT
+INFO     OPERATIONS_HTTP_TEST_CLIENT:logger_event_hook.py:12 GET http://127.0.0.1:8002/api/v1/operations?userId=9ae51409-328a-4631-8bab-fd518d1657b4&cardId=a37797c6-f153-4c9a-9e6a-31078306434e - Waiting for response
+INFO     OPERATIONS_HTTP_TEST_CLIENT:logger_event_hook.py:18 GET http://127.0.0.1:8002/api/v1/operations?userId=9ae51409-328a-4631-8bab-fd518d1657b4&cardId=a37797c6-f153-4c9a-9e6a-31078306434e - Status 200
+INFO     OPERATIONS_ASSERTIONS:operations.py:67 Check get operations response from models
+INFO     BASE_ASSERTIONS:base.py:10 Check that "operations count" equals to 1
+INFO     OPERATIONS_ASSERTIONS:operations.py:37 Check operation from model
+INFO     BASE_ASSERTIONS:base.py:10 Check that "id" equals to 95da4463-edcb-457a-8174-b4bd7593c25f
+INFO     BASE_ASSERTIONS:base.py:10 Check that "type" equals to PURCHASE
+INFO     BASE_ASSERTIONS:base.py:10 Check that "status" equals to IN_PROGRESS
+INFO     BASE_ASSERTIONS:base.py:10 Check that "amount" equals to 930.92
+INFO     BASE_ASSERTIONS:base.py:10 Check that "user_id" equals to 9ae51409-328a-4631-8bab-fd518d1657b4
+INFO     BASE_ASSERTIONS:base.py:10 Check that "card_id" equals to a37797c6-f153-4c9a-9e6a-31078306434e
+INFO     BASE_ASSERTIONS:base.py:10 Check that "category" equals to satellite
+INFO     BASE_ASSERTIONS:base.py:10 Check that "created_at" equals to 1995-04-18 13:34:37.609300
+INFO     BASE_ASSERTIONS:base.py:10 Check that "account_id" equals to 33d5b7c1-6807-47a9-b957-a0f2a353c35f

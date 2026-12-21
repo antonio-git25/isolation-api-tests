@@ -1,0 +1,16 @@
+INFO     OPERATIONS_KAFKA_PRODUCER_TEST_CLIENT:producer.py:27 Kafka message produced operations-service.operation-event.inbox
+INFO     OPERATIONS_KAFKA_PRODUCER_TEST_CLIENT:producer.py:34 Kafka producer flush started
+INFO     OPERATIONS_KAFKA_PRODUCER_TEST_CLIENT:producer.py:36 Kafka producer flush finished
+INFO     OPERATIONS_GRPC_TEST_CLIENT:logger_interceptor.py:11 REQUEST: /contracts.services.operations.OperationsService/GetOperations
+INFO     OPERATIONS_GRPC_TEST_CLIENT:logger_interceptor.py:13 RESPONSE: /contracts.services.operations.OperationsService/GetOperations
+INFO     OPERATIONS_ASSERTIONS:operations.py:68 Check get operations response from events
+INFO     BASE_ASSERTIONS:base.py:10 Check that "operations count" equals to 1
+INFO     OPERATIONS_ASSERTIONS:operations.py:36 Check operation from event
+INFO     BASE_ASSERTIONS:base.py:10 Check that "type" equals to 4
+INFO     BASE_ASSERTIONS:base.py:10 Check that "status" equals to 2
+INFO     BASE_ASSERTIONS:base.py:10 Check that "amount" equals to 4.68
+INFO     BASE_ASSERTIONS:base.py:10 Check that "user_id" equals to 78d77d64-9f58-45b1-a650-fd341cbf6317
+INFO     BASE_ASSERTIONS:base.py:10 Check that "card_id" equals to d86d36f8-c7d2-44c2-86c3-f98970cb347c
+INFO     BASE_ASSERTIONS:base.py:10 Check that "category" equals to supermarkets
+INFO     BASE_ASSERTIONS:base.py:10 Check that "created_at" equals to 1979-07-16 06:22:15
+INFO     BASE_ASSERTIONS:base.py:10 Check that "account_id" equals to f533917e-1677-4b8e-8682-4789e93f3c78

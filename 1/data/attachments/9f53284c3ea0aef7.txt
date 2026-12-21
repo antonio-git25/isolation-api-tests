@@ -1,0 +1,22 @@
+INFO     sqlalchemy.engine.Engine:base.py:2698 BEGIN (implicit)
+INFO     sqlalchemy.engine.Engine:base.py:1842 INSERT INTO operations (id, type, status, amount, user_id, card_id, account_id, category, created_at) VALUES (%(id)s::UUID, %(type)s, %(status)s, %(amount)s, %(user_id)s::UUID, %(card_id)s::UUID, %(account_id)s::UUID, %(category)s, %(created_at)s)
+INFO     sqlalchemy.engine.Engine:base.py:1842 [cached since 1.205s ago] {'id': UUID('75c67a3f-29cf-48b2-968d-c055e37f3a03'), 'type': <OperationTestType.PURCHASE: 'PURCHASE'>, 'status': <OperationTestStatus.COMPLETED: 'COMPLETED'>, 'amount': 847.26, 'user_id': UUID('d5cc7af7-e3c1-49bd-84de-58e16bc0f0bb'), 'card_id': UUID('aa87079d-4534-4c7e-b1f2-350a41392f6d'), 'account_id': UUID('0cf23494-2f68-4985-bfe3-2bd7dfbe6844'), 'category': 'healthcare', 'created_at': datetime.datetime(2025, 7, 23, 8, 49, 46, 404314)}
+INFO     sqlalchemy.engine.Engine:base.py:1842 SELECT operations.id, operations.type, operations.status, operations.amount, operations.user_id, operations.card_id, operations.account_id, operations.category, operations.created_at 
+FROM operations 
+WHERE operations.id = %(pk_1)s::UUID
+INFO     sqlalchemy.engine.Engine:base.py:1842 [cached since 1.204s ago] {'pk_1': UUID('75c67a3f-29cf-48b2-968d-c055e37f3a03')}
+INFO     sqlalchemy.engine.Engine:base.py:2704 COMMIT
+INFO     OPERATIONS_HTTP_TEST_CLIENT:logger_event_hook.py:12 GET http://127.0.0.1:8002/api/v1/operations?userId=d5cc7af7-e3c1-49bd-84de-58e16bc0f0bb&accountId=0cf23494-2f68-4985-bfe3-2bd7dfbe6844 - Waiting for response
+INFO     OPERATIONS_HTTP_TEST_CLIENT:logger_event_hook.py:18 GET http://127.0.0.1:8002/api/v1/operations?userId=d5cc7af7-e3c1-49bd-84de-58e16bc0f0bb&accountId=0cf23494-2f68-4985-bfe3-2bd7dfbe6844 - Status 200
+INFO     OPERATIONS_ASSERTIONS:operations.py:67 Check get operations response from models
+INFO     BASE_ASSERTIONS:base.py:10 Check that "operations count" equals to 1
+INFO     OPERATIONS_ASSERTIONS:operations.py:37 Check operation from model
+INFO     BASE_ASSERTIONS:base.py:10 Check that "id" equals to 75c67a3f-29cf-48b2-968d-c055e37f3a03
+INFO     BASE_ASSERTIONS:base.py:10 Check that "type" equals to PURCHASE
+INFO     BASE_ASSERTIONS:base.py:10 Check that "status" equals to COMPLETED
+INFO     BASE_ASSERTIONS:base.py:10 Check that "amount" equals to 847.26
+INFO     BASE_ASSERTIONS:base.py:10 Check that "user_id" equals to d5cc7af7-e3c1-49bd-84de-58e16bc0f0bb
+INFO     BASE_ASSERTIONS:base.py:10 Check that "card_id" equals to aa87079d-4534-4c7e-b1f2-350a41392f6d
+INFO     BASE_ASSERTIONS:base.py:10 Check that "category" equals to healthcare
+INFO     BASE_ASSERTIONS:base.py:10 Check that "created_at" equals to 2025-07-23 08:49:46.404314
+INFO     BASE_ASSERTIONS:base.py:10 Check that "account_id" equals to 0cf23494-2f68-4985-bfe3-2bd7dfbe6844

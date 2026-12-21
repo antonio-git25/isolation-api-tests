@@ -1,0 +1,16 @@
+INFO     OPERATIONS_KAFKA_PRODUCER_TEST_CLIENT:producer.py:27 Kafka message produced operations-service.operation-event.inbox
+INFO     OPERATIONS_KAFKA_PRODUCER_TEST_CLIENT:producer.py:34 Kafka producer flush started
+INFO     OPERATIONS_KAFKA_PRODUCER_TEST_CLIENT:producer.py:36 Kafka producer flush finished
+INFO     OPERATIONS_HTTP_TEST_CLIENT:logger_event_hook.py:12 GET http://127.0.0.1:8002/api/v1/operations?userId=df6d157e-90f0-4dcc-a2ce-87a8e8ee6756 - Waiting for response
+INFO     OPERATIONS_HTTP_TEST_CLIENT:logger_event_hook.py:18 GET http://127.0.0.1:8002/api/v1/operations?userId=df6d157e-90f0-4dcc-a2ce-87a8e8ee6756 - Status 200
+INFO     OPERATIONS_ASSERTIONS:operations.py:55 Check get operations response from events
+INFO     BASE_ASSERTIONS:base.py:10 Check that "operations count" equals to 1
+INFO     OPERATIONS_ASSERTIONS:operations.py:20 Check operation from event
+INFO     BASE_ASSERTIONS:base.py:10 Check that "type" equals to PURCHASE
+INFO     BASE_ASSERTIONS:base.py:10 Check that "status" equals to IN_PROGRESS
+INFO     BASE_ASSERTIONS:base.py:10 Check that "amount" equals to 402.17
+INFO     BASE_ASSERTIONS:base.py:10 Check that "user_id" equals to df6d157e-90f0-4dcc-a2ce-87a8e8ee6756
+INFO     BASE_ASSERTIONS:base.py:10 Check that "card_id" equals to 34a7d730-795a-41ad-9e23-0cc9fb96cab7
+INFO     BASE_ASSERTIONS:base.py:10 Check that "category" equals to travel
+INFO     BASE_ASSERTIONS:base.py:10 Check that "created_at" equals to 2020-06-30 09:53:49.935246
+INFO     BASE_ASSERTIONS:base.py:10 Check that "account_id" equals to 8de78c95-2789-49d1-8096-dfcdcaaab51a
