@@ -1,0 +1,22 @@
+INFO     sqlalchemy.engine.Engine:base.py:2698 BEGIN (implicit)
+INFO     sqlalchemy.engine.Engine:base.py:1842 INSERT INTO operations (id, type, status, amount, user_id, card_id, account_id, category, created_at) VALUES (%(id)s::UUID, %(type)s, %(status)s, %(amount)s, %(user_id)s::UUID, %(card_id)s::UUID, %(account_id)s::UUID, %(category)s, %(created_at)s)
+INFO     sqlalchemy.engine.Engine:base.py:1842 [cached since 1.248s ago] {'id': UUID('f48d4dd4-1afd-4edc-af34-67358225d2eb'), 'type': <OperationTestType.PURCHASE: 'PURCHASE'>, 'status': <OperationTestStatus.IN_PROGRESS: 'IN_PROGRESS'>, 'amount': 930.1, 'user_id': UUID('6b424312-74cd-4816-8ded-9f7c9b1a5fd5'), 'card_id': UUID('591480a7-1bf9-4cbc-8933-49d778b2fc38'), 'account_id': UUID('5b65bf1f-0fee-4fc6-92e6-9245525fa2b2'), 'category': 'beauty', 'created_at': datetime.datetime(2008, 7, 30, 14, 58, 2, 753289)}
+INFO     sqlalchemy.engine.Engine:base.py:1842 SELECT operations.id, operations.type, operations.status, operations.amount, operations.user_id, operations.card_id, operations.account_id, operations.category, operations.created_at 
+FROM operations 
+WHERE operations.id = %(pk_1)s::UUID
+INFO     sqlalchemy.engine.Engine:base.py:1842 [cached since 1.247s ago] {'pk_1': UUID('f48d4dd4-1afd-4edc-af34-67358225d2eb')}
+INFO     sqlalchemy.engine.Engine:base.py:2704 COMMIT
+INFO     OPERATIONS_HTTP_TEST_CLIENT:logger_event_hook.py:12 GET http://127.0.0.1:8002/api/v1/operations?userId=6b424312-74cd-4816-8ded-9f7c9b1a5fd5&cardId=591480a7-1bf9-4cbc-8933-49d778b2fc38 - Waiting for response
+INFO     OPERATIONS_HTTP_TEST_CLIENT:logger_event_hook.py:18 GET http://127.0.0.1:8002/api/v1/operations?userId=6b424312-74cd-4816-8ded-9f7c9b1a5fd5&cardId=591480a7-1bf9-4cbc-8933-49d778b2fc38 - Status 200
+INFO     OPERATIONS_ASSERTIONS:operations.py:67 Check get operations response from models
+INFO     BASE_ASSERTIONS:base.py:10 Check that "operations count" equals to 1
+INFO     OPERATIONS_ASSERTIONS:operations.py:37 Check operation from model
+INFO     BASE_ASSERTIONS:base.py:10 Check that "id" equals to f48d4dd4-1afd-4edc-af34-67358225d2eb
+INFO     BASE_ASSERTIONS:base.py:10 Check that "type" equals to PURCHASE
+INFO     BASE_ASSERTIONS:base.py:10 Check that "status" equals to IN_PROGRESS
+INFO     BASE_ASSERTIONS:base.py:10 Check that "amount" equals to 930.1
+INFO     BASE_ASSERTIONS:base.py:10 Check that "user_id" equals to 6b424312-74cd-4816-8ded-9f7c9b1a5fd5
+INFO     BASE_ASSERTIONS:base.py:10 Check that "card_id" equals to 591480a7-1bf9-4cbc-8933-49d778b2fc38
+INFO     BASE_ASSERTIONS:base.py:10 Check that "category" equals to beauty
+INFO     BASE_ASSERTIONS:base.py:10 Check that "created_at" equals to 2008-07-30 14:58:02.753289
+INFO     BASE_ASSERTIONS:base.py:10 Check that "account_id" equals to 5b65bf1f-0fee-4fc6-92e6-9245525fa2b2
