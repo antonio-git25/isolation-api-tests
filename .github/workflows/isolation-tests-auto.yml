@@ -3,8 +3,6 @@ name: Isolation Tests
 
 # Триггеры запуска workflow
 on:
-  workflow_dispatch: #for manual running
-
   # Запуск при пуше в ветку main
   push:
     branches:
